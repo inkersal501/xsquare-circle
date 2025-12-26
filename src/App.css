@@ -1,0 +1,36 @@
+#root {
+  max-width: 100%;
+  margin: 0px;
+  padding: 0px;
+  /* text-align: center; */
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.square {
+  width: 300px;
+  height: 300px;
+  background-color: #ffd31c;
+  border: 3px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circle {
+  width: 220px;
+  height: 220px;
+  background-color: #2b67e6;
+  border-radius: 50%;
+  border: 3px solid black;
+}
